@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!--
+    ================================================================
+    HEAD DEL DOCUMENTO
+    ================================================================
+    El <head> contiene información que el navegador necesita para
+    interpretar correctamente la página.
+
+    Aquí se configuran:
+    - Codificación de caracteres.
+    - Responsive design.
+    - Título de la pestaña.
+    - Descripción para buscadores.
+    - Conexión con el archivo CSS externo.
+  -->
+
+  <!-- Permite usar tildes, ñ y caracteres especiales correctamente. -->
+  <meta charset="UTF-8" />
+
+  <!-- Hace que la página se adapte a celulares, tabletas y computadores. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Descripción breve de la página. Es útil para buscadores y accesibilidad. -->
+  <meta
+    name="description"
+    content="Hoja de vida digital de un aprendiz de desarrollo web. Landing page profesional con perfil, habilidades, proyectos y contacto."
+  />
+
+  <!-- Título que aparece en la pestaña del navegador. -->
+  <title>Hoja de Vida Digital | Sebastian Caceres</title>
+
+  <!--
+    Conexión con el archivo CSS.
+    href indica la ruta del archivo de estilos.
+    rel="stylesheet" le dice al navegador que este archivo contiene estilos CSS.
+  -->
+  <link rel="stylesheet" href="./css/styles.css"/>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <span class="brand-avatar">SC</span>
+        <span class="brand-text">Sebastián Cáceres</span>
+      </a>
+      <button class="menu-toggle" type="button" id="menuToggle"
+        aria-label="Abrir menú" aria-controls="navMenu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#perfil">Perfil</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#educacion">Educación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" id="themeToggle" aria-label="Cambiar tema">☾</button>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+
+    <!-- HERO -->
+    <section class="hero section" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Aprendiz SENA · Desarrollo Front-End</p>
+          <h1>Hola, soy <span>Sebastián Cáceres</span>. Construyo interfaces web claras y funcionales.</h1>
+          <p class="hero-description">
+            Soy una persona creativa, responsable y orientada al aprendizaje continuo.
+            Me interesa el desarrollo web, el diseño UI/UX y la creación de experiencias digitales modernas.
+            Disfruto trabajar en interfaces visuales, organización de contenido y proyectos donde pueda combinar diseño y tecnología.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#proyectos">Ver proyectos</a>
+            <a class="button secondary" href="#contacto">Contactar</a>
+            <button class="button ghost" type="button" id="printButton">Guardar PDF</button>
+          </div>
+          <ul class="quick-info">
+            <li>📍 Cundinamarca, Colombia</li>
+            <li>💼 Disponible para prácticas y proyectos</li>
+            <li>📧 sebas25caceres@gmail.com</li>
+          </ul>
+        </div>
+        <aside class="profile-card reveal" aria-label="Resumen profesional">
+          <img src="https://placehold.co/420x420/f3ede4/c8582a?text=SC"
+            alt="Retrato profesional de Sebastián Cáceres" class="profile-photo" />
+          <div class="profile-card-body">
+            <h2>Sebastián Cáceres</h2>
+            <p>Desarrollador Front-End en formación</p>
+            <div class="badge-list">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PERFIL -->
+    <section class="section" id="perfil">
+      <div class="container two-columns">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Perfil</p>
+          <h2>Perfil profesional</h2>
+          <p>Quién soy, qué sé hacer y qué tipo de oportunidades busco.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Sobre mí</h3>
+          <p>
+            Soy una persona creativa, responsable y orientada al aprendizaje continuo.
+            Me interesa el desarrollo web, el diseño UI/UX y la creación de experiencias digitales modernas.
+            Disfruto trabajar en interfaces visuales, organización de contenido y proyectos donde pueda combinar diseño y tecnología.
+            Actualmente continúo fortaleciendo mis habilidades en HTML, CSS, JavaScript y diseño responsive.
+          </p>
+          <ul class="check-list">
+            <li>Creatividad y atención al detalle.</li>
+            <li>Capacidad de aprendizaje rápido.</li>
+            <li>Interés por el diseño visual y la experiencia de usuario.</li>
+            <li>Trabajo colaborativo y adaptación a nuevas herramientas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section section-soft" id="habilidades">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="section-kicker">Competencias</p>
+          <h2>Habilidades técnicas y personales</h2>
+          <p>Tecnologías y herramientas que manejo actualmente.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-header"><h3>HTML semántico</h3><span>90%</span></div>
+            <div class="skill-bar"><span data-level="90%"></span></div>
+            <p>Uso de etiquetas semánticas, estructura ordenada y accesibilidad básica.</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-header"><h3>CSS responsive</h3><span>85%</span></div>
+            <div class="skill-bar"><span data-level="85%"></span></div>
+            <p>Diseño adaptable con Flexbox, Grid, variables CSS y media queries.</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-header"><h3>JavaScript</h3><span>70%</span></div>
+            <div class="skill-bar"><span data-level="70%"></span></div>
+            <p>Manipulación del DOM, eventos, funciones, arreglos y lógica básica.</p>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-header"><h3>UI/UX básico</h3><span>80%</span></div>
+            <div class="skill-bar"><span data-level="80%"></span></div>
+            <p>Diseño centrado en el usuario, jerarquía visual, color y legibilidad.</p>
+          </article>
+        </div>
+        <div class="tools-card reveal">
+          <h3>Herramientas y tecnologías</h3>
+          <div class="tag-cloud">
+            <span>Visual Studio Code</span><span>GitHub</span><span>Figma</span>
+            <span>Penpot</span><span>Canva</span><span>HTML5</span><span>CSS3</span>
+            <span>JavaScript</span><span>Bootstrap</span><span>UI/UX</span>
+          </div>
+        </div>
+
+        <!-- IDIOMAS -->
+        <div class="tools-card reveal" style="margin-top:1.5rem">
+          <h3>Idiomas</h3>
+          <div class="languages-grid">
+            <div class="lang-card">
+              <span class="lang-flag">🇨🇴</span>
+              <div class="lang-info">
+                <span class="lang-name">Español</span>
+                <span class="lang-level">Nativo</span>
+                <span class="lang-desc">Lengua materna</span>
+              </div>
+            </div>
+            <div class="lang-card">
+              <span class="lang-flag">🇺🇸</span>
+              <div class="lang-info">
+                <span class="lang-name">Inglés</span>
+                <span class="lang-level">B2 · Intermedio</span>
+                <span class="lang-desc">Lectura y escritura técnica</span>
+              </div>
+            </div>
+            <div class="lang-card">
+              <span class="lang-flag">🇰🇷</span>
+              <div class="lang-info">
+                <span class="lang-name">Coreano</span>
+                <span class="lang-level">Aprendiz</span>
+                <span class="lang-desc">Hangeul y vocabulario básico</span>
+              </div>
+            </div>
+            <div class="lang-card">
+              <span class="lang-flag">🇨🇳</span>
+              <div class="lang-info">
+                <span class="lang-name">Chino Mandarín</span>
+                <span class="lang-level">Aprendiz</span>
+                <span class="lang-desc">Introducción y frases básicas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="section-kicker">Portafolio</p>
+          <h2>Proyectos destacados</h2>
+          <p>Proyectos académicos, retos personales y ejercicios completos.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <img src="C:\Users\andre\Downloads\Curriculum\img\Captura de pantalla 2026-05-24 173732.png"
+              alt="Vista previa tienda virtual" />
+            <div class="project-body">
+              <p class="project-type">E-commerce · Diseño & Desarrollo</p>
+              <h3>Tienda Virtual</h3>
+              <p>Diseño UI/UX completo en Figma y Penpot, y desarrollo front-end con HTML, CSS y JavaScript. Incluye catálogo de productos, carrito de compras y diseño responsive.</p>
+              <div class="project-links">
+                <a href="#https://github.com/EBASSK/Tienda-virtual-kpop" target="_blank" rel="noopener noreferrer">Ver demo</a>
+                <a href="https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Código</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="https://placehold.co/640x380/f3ede4/c8582a?text=BTS+Fan+Page"
+              alt="Vista previa BTS Fan Page" />
+            <div class="project-body">
+              <p class="project-type">Fan Page</p>
+              <h3>BTS Fan Page</h3>
+              <p>Página web temática con HTML, CSS y JavaScript. Navbar, grid de contenido, scroll effects y diseño responsive.</p>
+              <div class="project-links">
+                <a href="#https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Ver demo</a>
+                <a href="https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Código</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="https://placehold.co/640x380/e8dfd3/8a2f0e?text=App+Lab"
+              alt="Vista previa app instrumentos" />
+            <div class="project-body">
+              <p class="project-type">Aplicación · Machine Learning</p>
+              <h3>App de reconocimiento de instrumentos de laboratorio</h3>
+              <p>App móvil con Machine Learning para identificar instrumentos de laboratorio. Desarrollada con Teachable Machine y App Inventor.</p>
+              <div class="project-links">
+                <a href="#https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Ver demo</a>
+                <a href="https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Código</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <img src="C:\Users\andre\Downloads\Curriculum\img\Captura de pantalla 2026-05-24 175113.png"
+              alt="Vista previa portafolio" />
+            <div class="project-body">
+              <p class="project-type">Portafolio</p>
+              <h3>Hoja de vida digital</h3>
+              <p>Este mismo portafolio: landing page responsive con perfil, habilidades, proyectos, formación y contacto. HTML, CSS y JS en un solo archivo.</p>
+              <div class="project-links">
+                <a href="#https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Ver demo</a>
+                <a href="https://github.com/EBASSK" target="_blank" rel="noopener noreferrer">Código</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section section-soft" id="experiencia">
+      <div class="container two-columns">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Trayectoria</p>
+          <h2>Experiencia y participación</h2>
+          <p>Actividades donde he aplicado competencias técnicas y trabajo en equipo.</p>
+        </div>
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <span class="timeline-date">2025 · Actualidad</span>
+            <h3>Aprendiz de desarrollo web</h3>
+            <p>Desarrollo de interfaces web responsive y creación de proyectos académicos utilizando HTML, CSS y JavaScript. Participación en actividades enfocadas en diseño web, experiencia de usuario y soluciones digitales.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2024</span>
+            <h3>Proyectos académicos colaborativos</h3>
+            <p>Trabajo en equipo para la creación de páginas web y actividades relacionadas con diseño visual, maquetación responsive y organización de contenido digital.</p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2023</span>
+            <h3>Experiencia en herramientas digitales</h3>
+            <p>Uso de plataformas digitales, edición visual y creación de contenido académico y creativo enfocado en diseño y tecnología.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCACIÓN -->
+    <section class="section" id="educacion">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <p class="section-kicker">Formación</p>
+          <h2>Educación y certificaciones</h2>
+          <p>Formación académica y cursos complementarios.</p>
+        </div>
+        <div class="education-grid">
+          <article class="education-card reveal">
+            <h3>Técnico en Programación</h3>
+            <p class="education-place">SENA · Colombia</p>
+            <p class="education-date">2026 - Actualidad</p>
+            <p>Formación en programación, desarrollo web, lógica de programación, bases de datos y creación de soluciones digitales.</p>
+          </article>
+          <article class="education-card reveal">
+            <h3>Habilidades Blandas</h3>
+            <p class="education-place">SENA</p>
+            <p class="education-date">2025</p>
+            <p>Formación en competencias interpersonales, comunicación efectiva, trabajo en equipo y resolución de conflictos.</p>
+          </article>
+          <article class="education-card reveal">
+            <h3>C++ Básico</h3>
+            <p class="education-place">SENA</p>
+            <p class="education-date">2025</p>
+            <p>Introducción a la programación estructurada con C++, lógica computacional, variables y estructuras de control.</p>
+          </article>
+          <article class="education-card reveal">
+            <h3>Bachiller Académico</h3>
+            <p class="education-place">I.E. San Patricio · Puente de Piedra</p>
+            <p class="education-date">2025</p>
+            <p>Formación académica con interés en tecnología, creatividad y proyectos digitales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Contacto</p>
+          <h2>Hablemos de oportunidades</h2>
+          <p>Disponible para prácticas, proyectos freelance o colaboración académica.</p>
+          <div class="contact-list">
+            <p><strong>Email:</strong> <span id="emailText">sebas25caceres@gmail.com</span></p>
+            <p><strong>Teléfono:</strong> +57 314 445 3887</p>
+            <p><strong>Ciudad:</strong> Cundinamarca, Colombia</p>
+            <p><strong>LinkedIn:</strong> Sebastián Cáceres</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/EBASSK" target="_blank" style="color:var(--accent-2)">github.com/EBASSK</a></p>
+          </div>
+          <button class="button primary" type="button" id="copyEmailButton">Copiar correo</button>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" placeholder="Nombre de quien contacta" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="empresa@correo.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" placeholder="Escribe el mensaje aquí..." required></textarea>
+          </div>
+          <button class="button secondary" type="submit">Enviar mensaje</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Hoja de vida digital · Sebastián Cáceres · <span id="currentYear"></span></p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>
